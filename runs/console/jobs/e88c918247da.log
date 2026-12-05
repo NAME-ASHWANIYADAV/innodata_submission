@@ -1,0 +1,14 @@
+$ C:\Python312\python.exe verify_claims.py
+
+CLAIMS AUDIT  (claims.yaml vs recomputation from ledger.csv + certificates)
+----------------------------------------------------------------------------
+  acceptance_rate                  claimed=      0.7714  recomputed=      0.7714  MATCH
+  candidates_total                 claimed=          35  recomputed=          35  MATCH
+  certificates_on_disk             claimed=          10  recomputed=          10  MATCH
+  certificates_passing_gates       claimed=          10  recomputed=          10  MATCH
+  certified                        claimed=          27  recomputed=          27  MATCH
+  cheaters_caught_rate             claimed=         1.0  recomputed=         1.0  MATCH
+  manual_interventions             claimed=           0  recomputed=           0  MATCH
+  mean_cost_accepted_usd           claimed=      0.0693  recomputed=      0.0693  MATCH
+----------------------------------------------------------------------------
+RESULT: ALL CLAIMS MATCH

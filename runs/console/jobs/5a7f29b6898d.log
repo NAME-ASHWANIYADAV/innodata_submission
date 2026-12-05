@@ -1,0 +1,3 @@
+$ C:\Users\HP\OneDrive\Desktop\innodata\.venv\Scripts\python.exe -m gauntlet.cli regauntlet --task cachetools-exc-003
+
+REPLAY OK  manifest: 7/7 intact; gates: all pass

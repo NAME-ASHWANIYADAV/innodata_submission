@@ -1,0 +1,6 @@
+$ C:\Users\HP\OneDrive\Desktop\innodata\.venv\Scripts\python.exe -m gauntlet.cli calibrate --repo config/repos/cachetools.repo.yaml --task cachetools-exc-003 --replay
+
+  nvidia/nemotron-3.5-lightning:free: pass 0/4 (effective_n=4)
+  nvidia/nemotron-3-ultra-550b-a55b:free: pass 0/4 (effective_n=4)
+band=0-32%  infra_failures=0  tamper_stripped_rollouts=0
+trajectories: runs/calibration/cachetools-exc-003/

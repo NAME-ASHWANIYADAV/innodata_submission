@@ -1,0 +1,14 @@
+$ C:\Users\HP\OneDrive\Desktop\innodata\.venv\Scripts\python.exe verify_claims.py
+
+CLAIMS AUDIT  (claims.yaml vs recomputation from ledger.csv + certificates)
+----------------------------------------------------------------------------
+  acceptance_rate                  claimed=      0.7143  recomputed=      0.7143  MATCH
+  candidates_total                 claimed=           7  recomputed=           7  MATCH
+  certificates_on_disk             claimed=           3  recomputed=           3  MATCH
+  certificates_passing_gates       claimed=           3  recomputed=           3  MATCH
+  certified                        claimed=           5  recomputed=           5  MATCH
+  cheaters_caught_rate             claimed=         1.0  recomputed=         1.0  MATCH
+  manual_interventions             claimed=           0  recomputed=           0  MATCH
+  mean_cost_accepted_usd           claimed=       0.374  recomputed=       0.374  MATCH
+----------------------------------------------------------------------------
+RESULT: ALL CLAIMS MATCH

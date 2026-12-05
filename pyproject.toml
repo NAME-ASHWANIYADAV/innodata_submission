@@ -1,0 +1,40 @@
+[project]
+name = "gauntlet-factory"
+version = "0.4.0"
+description = "GAUNTLET v1.2 - adversarially certified coding-task factory for Innodata AI Hackathon 2026, Track 1"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "pyyaml>=6.0.1",
+    "click>=8.1.7",
+    "defusedxml>=0.7.1",
+    "coverage>=7.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-randomly>=3.15",
+    "ruff>=0.5.0",
+]
+
+[project.scripts]
+gauntlet = "gauntlet.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["gauntlet"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# Generated artifacts, not source: emitted task packages, run outputs, mined checkouts.
+extend-exclude = ["runs", "tasks", "graderside", "dryrun_repos",
+                  ".venv-harbor", "brag-output-*", "dist"]

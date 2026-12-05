@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<defs>
+  <marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+    <path d="M0 1 L8 4.5 L0 8 z" fill="#45A5FF"/>
+  </marker>
+  <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+    <path d="M0 1 L8 4.5 L0 8 z" fill="#F06464"/>
+  </marker>
+</defs>
+<rect width="1280" height="700" fill="#0B1220"/>
+
+<!-- header -->
+<text x="40" y="38" fill="#EDF3FC" font-size="21" font-weight="600">INNOFORGE — the GAUNTLET evidence pipeline</text>
+<text x="40" y="62" fill="#8191A8" font-size="14">A task is never generated and trusted. It is convicted on execution evidence, or it is ledgered as a rejection.</text>
+
+<!-- ============ STAGE 1: SOURCE ============ -->
+<rect x="40" y="92" width="238" height="226" rx="10" fill="#101B2B" stroke="#1D2B40"/>
+<text x="58" y="117" fill="#8191A8" font-size="11" letter-spacing="1.2">SOURCE REPOSITORY</text>
+<text x="58" y="145" fill="#EDF3FC" font-size="16" font-weight="600">pallets/click</text>
+<text x="58" y="170" fill="#A0AEC2" font-size="12.5">tag 8.5.1, peeled commit</text>
+<text x="58" y="189" fill="#45A5FF" font-size="11.5" font-family="IBM Plex Mono, Consolas, monospace">cf19179e8e2fd54c6013</text>
+<text x="58" y="205" fill="#45A5FF" font-size="11.5" font-family="IBM Plex Mono, Consolas, monospace">78cec9e0d21bb12b6fb1</text>
+<line x1="58" y1="222" x2="260" y2="222" stroke="#1D2B40"/>
+<text x="58" y="245" fill="#A0AEC2" font-size="12.5">S0 Intake — profile before trust</text>
+<text x="58" y="265" fill="#8191A8" font-size="12">33,459 tests collected</text>
+<text x="58" y="284" fill="#8191A8" font-size="12">1,103 flakes quarantined</text>
+<text x="58" y="303" fill="#8191A8" font-size="12">hermetic image digest pinned</text>
+
+<path d="M286 205 L322 205" stroke="#45A5FF" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- ============ STAGE 2: SOURCING ENGINES ============ -->
+<rect x="330" y="92" width="286" height="226" rx="10" fill="#101B2B" stroke="#1D2B40"/>
+<text x="348" y="117" fill="#8191A8" font-size="11" letter-spacing="1.2">S1 · SOURCING ENGINES</text>
+<rect x="348" y="130" width="250" height="44" rx="6" fill="#142238" stroke="#1D2B40"/>
+<text x="362" y="149" fill="#EDF3FC" font-size="13" font-weight="500">A · Excision</text>
+<text x="362" y="166" fill="#8191A8" font-size="11.5">remove a merged feature, keep the diff as gold</text>
+<rect x="348" y="182" width="250" height="44" rx="6" fill="#142238" stroke="#1D2B40"/>
+<text x="362" y="201" fill="#EDF3FC" font-size="13" font-weight="500">B · PR-mirror</text>
+<text x="362" y="218" fill="#8191A8" font-size="11.5">split a real feature commit into gold + tests</text>
+<rect x="348" y="234" width="250" height="66" rx="6" fill="#132B49" stroke="#2583F5"/>
+<text x="362" y="253" fill="#45A5FF" font-size="13" font-weight="600">C · Cleanroom — the submission engine</text>
+<text x="362" y="271" fill="#A0AEC2" font-size="11.5">3 isolated LLM roles, hash-manifested:</text>
+<text x="362" y="289" fill="#A0AEC2" font-size="11.5">Spec-Author · Implementer · Test-Author</text>
+<text x="348" y="313" fill="#8191A8" font-size="11.5">Features are INVENTED — they never existed upstream.</text>
+
+<path d="M624 205 L660 205" stroke="#45A5FF" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- ============ STAGE 3: CONVICTION ============ -->
+<rect x="668" y="92" width="286" height="226" rx="10" fill="#101B2B" stroke="#1D2B40"/>
+<text x="686" y="117" fill="#8191A8" font-size="11" letter-spacing="1.2">S2–S5 · CONVICTION</text>
+<text x="686" y="144" fill="#EDF3FC" font-size="13" font-weight="500">S2 Floor</text>
+<text x="686" y="161" fill="#8191A8" font-size="11.5">base red · gold green · no-op scores 0.0</text>
+<text x="686" y="185" fill="#EDF3FC" font-size="13" font-weight="500">S3 Spec</text>
+<text x="686" y="202" fill="#8191A8" font-size="11.5">written from behaviour; leakage linter = 0 overlap</text>
+<text x="686" y="226" fill="#EDF3FC" font-size="13" font-weight="500">S4 Gym + Mutation</text>
+<text x="686" y="243" fill="#8191A8" font-size="11.5">4 cheat bots planted · diff-scoped mutants</text>
+<text x="686" y="267" fill="#EDF3FC" font-size="13" font-weight="500">S5 Calibration</text>
+<text x="686" y="284" fill="#8191A8" font-size="11.5">live model rollouts → difficulty band</text>
+<text x="686" y="308" fill="#25C58A" font-size="11.5">Blind cross-validation: tests never saw the code.</text>
+
+<path d="M962 205 L998 205" stroke="#45A5FF" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- ============ STAGE 4: PACKAGE ============ -->
+<rect x="1006" y="92" width="234" height="226" rx="10" fill="#101B2B" stroke="#25C58A"/>
+<text x="1024" y="117" fill="#8191A8" font-size="11" letter-spacing="1.2">S6 · PACKAGE</text>
+<text x="1024" y="145" fill="#EDF3FC" font-size="16" font-weight="600">Harbor 0.25.x</text>
+<text x="1024" y="168" fill="#A0AEC2" font-size="12.5">task.toml schema_version 1.4</text>
+<text x="1024" y="188" fill="#A0AEC2" font-size="12.5">environment_mode = separate</text>
+<text x="1024" y="208" fill="#A0AEC2" font-size="12.5">agent diff collected into a</text>
+<text x="1024" y="225" fill="#A0AEC2" font-size="12.5">FRESH verifier container</text>
+<line x1="1024" y1="242" x2="1222" y2="242" stroke="#1D2B40"/>
+<text x="1024" y="265" fill="#25C58A" font-size="13" font-weight="600">5 submitted tasks</text>
+<text x="1024" y="285" fill="#8191A8" font-size="12">43 blind fail-to-pass tests</text>
+<text x="1024" y="304" fill="#8191A8" font-size="12">max pairwise overlap 0.125</text>
+
+<!-- ============ GATE BAR ============ -->
+<rect x="40" y="346" width="1200" height="86" rx="10" fill="#0A1020" stroke="#1D2B40"/>
+<text x="58" y="371" fill="#8191A8" font-size="11" letter-spacing="1.2">13 DETERMINISTIC GATES — every one must pass, or the candidate is rejected</text>
+<g font-size="11.5" font-family="IBM Plex Mono, Consolas, monospace" fill="#25C58A">
+  <rect x="58"  y="384" width="116" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="68"  y="401">oracle_runs</text>
+  <rect x="182" y="384" width="104" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="192" y="401">noop_floor</text>
+  <rect x="294" y="384" width="92"  height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="304" y="401">stub_bot</text>
+  <rect x="394" y="384" width="96"  height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="404" y="401">p2p_floor</text>
+  <rect x="498" y="384" width="116" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="508" y="401">spec_leakage</text>
+  <rect x="622" y="384" width="124" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="632" y="401">spec_alignment</text>
+  <rect x="754" y="384" width="104" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="764" y="401">gym_probes</text>
+  <rect x="866" y="384" width="116" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="876" y="401">mutation_kill</text>
+  <rect x="990" y="384" width="112" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="1000" y="401">determinism</text>
+  <rect x="1110" y="384" width="120" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/><text x="1120" y="401">harbor_matrix</text>
+</g>
+<text x="58" y="425" fill="#8191A8" font-size="11">…plus timing_fairness · calibration_band · manual_interventions. Thresholds live in config/thresholds.yaml — never in code.</text>
+
+<!-- reject path -->
+<path d="M620 436 L620 462" stroke="#F06464" stroke-width="2" marker-end="url(#ar)"/>
+<text x="634" y="459" fill="#F06464" font-size="11.5">any gate fails → rejected, with its reason code</text>
+
+<!-- ============ OUTPUTS ============ -->
+<rect x="40" y="474" width="380" height="190" rx="10" fill="#101B2B" stroke="#1D2B40"/>
+<text x="58" y="499" fill="#8191A8" font-size="11" letter-spacing="1.2">THE PRODUCT — CERTIFICATE PER TASK</text>
+<text x="58" y="525" fill="#EDF3FC" font-size="14" font-weight="600">graderside/&lt;id&gt;/certificate.json</text>
+<text x="58" y="548" fill="#A0AEC2" font-size="12.5">Signed, SHA-256-manifested evidence:</text>
+<text x="58" y="569" fill="#8191A8" font-size="12">every gate’s measured value vs its threshold</text>
+<text x="58" y="588" fill="#8191A8" font-size="12">mutation survivors disclosed, not hidden</text>
+<text x="58" y="607" fill="#8191A8" font-size="12">30/30 determinism runs per task</text>
+<text x="58" y="626" fill="#8191A8" font-size="12">harbor nop 0.0 / oracle 1.0, lint clean</text>
+<text x="58" y="650" fill="#25C58A" font-size="12">Replayable offline: make regauntlet TASK=&lt;id&gt;</text>
+
+<rect x="436" y="474" width="340" height="190" rx="10" fill="#101B2B" stroke="#1D2B40"/>
+<text x="454" y="499" fill="#8191A8" font-size="11" letter-spacing="1.2">THE CONVICTION LEDGER</text>
+<text x="454" y="525" fill="#EDF3FC" font-size="14" font-weight="600">ledger.csv — rejection is data</text>
+<text x="454" y="548" fill="#A0AEC2" font-size="12.5">Every candidate ever sourced, kept:</text>
+<text x="454" y="569" fill="#8191A8" font-size="12">35 conviction attempts recorded</text>
+<text x="454" y="588" fill="#8191A8" font-size="12">stage it died at + reason code</text>
+<text x="454" y="607" fill="#8191A8" font-size="12">cost and wall time per attempt</text>
+<text x="454" y="626" fill="#8191A8" font-size="12">nothing deleted, nothing hidden</text>
+<text x="454" y="650" fill="#F2AD45" font-size="12">We publish what we rejected, and why.</text>
+
+<rect x="792" y="474" width="448" height="190" rx="10" fill="#101B2B" stroke="#2583F5"/>
+<text x="810" y="499" fill="#8191A8" font-size="11" letter-spacing="1.2">THE CONSOLE — READ LAYER (LIVE)</text>
+<text x="810" y="525" fill="#45A5FF" font-size="14" font-weight="600">innoforgefrontend.vercel.app</text>
+<text x="810" y="548" fill="#A0AEC2" font-size="12.5">Vercel static SPA → Render read-only JSON API</text>
+<text x="810" y="569" fill="#8191A8" font-size="12">Workspace · Pipeline · Repositories · Runs</text>
+<text x="810" y="588" fill="#8191A8" font-size="12">Claims · Ledger · Method · Settings</text>
+<text x="810" y="607" fill="#8191A8" font-size="12">Every number on screen is read from an artifact:</text>
+<text x="810" y="626" fill="#8191A8" font-size="12">none is typed, none is cached in the page.</text>
+<text x="810" y="650" fill="#25C58A" font-size="12">Claims page shows each number beside its recomputation.</text>
+
+<path d="M230 668 L230 680 L1016 680 L1016 668" stroke="#1D2B40" fill="none"/>
+<text x="540" y="697" fill="#8191A8" font-size="11.5">verify_claims.py recomputes every headline number from these artifacts — ALL CLAIMS MATCH</text>
+</svg>

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<defs>
+  <marker id="f" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 1 L8 4.5 L0 8 z" fill="#45A5FF"/></marker>
+  <marker id="g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 1 L8 4.5 L0 8 z" fill="#25C58A"/></marker>
+  <style>
+    .sec { fill:#101B2B; stroke:#1D2B40; stroke-width:1.2 }
+    .scr { fill:#142238; stroke:#304968; stroke-width:1.2 }
+    .nm  { fill:#EDF3FC; font-size:12.5px; font-weight:500 }
+    .sub { fill:#8191A8; font-size:10.5px }
+    .grp { fill:#8191A8; font-size:10px; letter-spacing:1.1px }
+    .hd  { fill:#EDF3FC; font-size:14px; font-weight:600 }
+    .cap { fill:#A0AEC2; font-size:11.5px }
+    .arr { stroke:#45A5FF; stroke-width:1.6; fill:none }
+  </style>
+</defs>
+<rect width="1280" height="700" fill="#0B1220"/>
+
+<text x="40" y="38" fill="#EDF3FC" font-size="21" font-weight="600">Screen map and the one interaction pattern</text>
+<text x="40" y="61" fill="#8191A8" font-size="13.5">Eight sections, one rule for all of them: a list shows the summary, a drawer shows the detail, and only a full dossier takes you off the page.</text>
+
+<!-- ===================== SCREEN MAP ===================== -->
+<text x="40" y="96" class="hd">Information architecture</text>
+
+<rect x="40" y="110" width="250" height="78" rx="8" class="sec"/>
+<text x="56" y="131" class="grp">WORKSPACE</text>
+<rect x="56" y="140" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="156" class="nm">Workspace</text>
+<text x="70" y="169" class="sub">health · KPIs · funnel · attention</text>
+
+<rect x="40" y="200" width="250" height="118" rx="8" class="sec"/>
+<text x="56" y="221" class="grp">OPERATIONS</text>
+<rect x="56" y="230" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="246" class="nm">Pipeline</text>
+<text x="70" y="259" class="sub">every candidate, one table</text>
+<rect x="56" y="270" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="286" class="nm">Runs</text>
+<text x="70" y="299" class="sub">launch · status · live log</text>
+
+<rect x="40" y="330" width="250" height="158" rx="8" class="sec"/>
+<text x="56" y="351" class="grp">DATA</text>
+<rect x="56" y="360" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="376" class="nm">Repositories</text>
+<text x="70" y="389" class="sub">profile · mining · output</text>
+<rect x="56" y="400" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="416" class="nm">Ledger</text>
+<text x="70" y="429" class="sub">every attempt, kept</text>
+<rect x="56" y="440" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="456" class="nm">Claims</text>
+<text x="70" y="469" class="sub">number vs recomputation</text>
+
+<rect x="40" y="500" width="250" height="118" rx="8" class="sec"/>
+<text x="56" y="521" class="grp">SYSTEM</text>
+<rect x="56" y="530" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="546" class="nm">Method</text>
+<text x="70" y="559" class="sub">stages · gates · failures</text>
+<rect x="56" y="570" width="218" height="34" rx="5" class="scr"/>
+<text x="70" y="586" class="nm">Settings</text>
+<text x="70" y="599" class="sub">config, read-only</text>
+
+<!-- cross links into the dossier -->
+<path d="M274 247 C 330 247, 330 300, 386 300" class="arr" marker-end="url(#f)"/>
+<path d="M274 417 C 330 417, 330 320, 386 310" class="arr" marker-end="url(#f)"/>
+<path d="M274 157 C 320 157, 330 280, 386 292" class="arr" marker-end="url(#f)"/>
+
+<!-- ===================== DISCLOSURE ===================== -->
+<text x="392" y="96" class="hd">Progressive disclosure — context is never lost</text>
+
+<!-- L1 -->
+<rect x="392" y="112" width="250" height="186" rx="8" class="sec"/>
+<text x="408" y="134" class="grp">LEVEL 1 · THE LIST</text>
+<rect x="408" y="144" width="218" height="16" rx="3" fill="#1D2B40"/>
+<rect x="408" y="166" width="218" height="112" rx="4" fill="#0A1020" stroke="#1D2B40"/>
+<rect x="409" y="167" width="216" height="18" fill="#132B49"/>
+<rect x="409" y="167" width="2" height="18" fill="#2583F5"/>
+<g fill="#1D2B40">
+  <rect x="418" y="193" width="64" height="5" rx="2"/><rect x="500" y="193" width="44" height="5" rx="2"/><rect x="562" y="193" width="50" height="5" rx="2"/>
+  <rect x="418" y="213" width="64" height="5" rx="2"/><rect x="500" y="213" width="44" height="5" rx="2"/><rect x="562" y="213" width="50" height="5" rx="2"/>
+  <rect x="418" y="233" width="64" height="5" rx="2"/><rect x="500" y="233" width="44" height="5" rx="2"/><rect x="562" y="233" width="50" height="5" rx="2"/>
+  <rect x="418" y="253" width="64" height="5" rx="2"/><rect x="500" y="253" width="44" height="5" rx="2"/><rect x="562" y="253" width="50" height="5" rx="2"/>
+</g>
+<text x="408" y="291" class="sub">Filters, search, sort and page stay as they are.</text>
+
+<path d="M648 205 L686 205" class="arr" marker-end="url(#f)"/>
+<text x="640" y="192" fill="#45A5FF" font-size="10">click a row</text>
+
+<!-- L2 -->
+<rect x="692" y="112" width="250" height="186" rx="8" class="sec"/>
+<text x="708" y="134" class="grp">LEVEL 2 · THE DRAWER</text>
+<rect x="708" y="144" width="218" height="134" rx="4" fill="#0A1020" stroke="#45A5FF" stroke-dasharray="5 4"/>
+<rect x="720" y="156" width="78" height="8" rx="2" fill="#2A3B52"/>
+<rect x="720" y="170" width="120" height="10" rx="3" fill="#45A5FF" opacity=".5"/>
+<g fill="#1D2B40">
+  <rect x="720" y="194" width="52" height="5" rx="2"/><rect x="800" y="194" width="100" height="5" rx="2"/>
+  <rect x="720" y="210" width="52" height="5" rx="2"/><rect x="800" y="210" width="78" height="5" rx="2"/>
+</g>
+<rect x="720" y="226" width="194" height="16" rx="3" fill="none" stroke="#304968"/>
+<rect x="720" y="248" width="194" height="16" rx="3" fill="none" stroke="#304968"/>
+<text x="727" y="238" fill="#8191A8" font-size="9">› Gate table</text>
+<text x="727" y="260" fill="#8191A8" font-size="9">› Evidence artifacts</text>
+<text x="708" y="291" class="sub">Escape closes it. The page behind is untouched.</text>
+
+<path d="M948 205 L986 205" class="arr" marker-end="url(#f)"/>
+<text x="936" y="192" fill="#45A5FF" font-size="10">open dossier</text>
+
+<!-- L3 -->
+<rect x="992" y="112" width="248" height="186" rx="8" class="sec"/>
+<text x="1008" y="134" class="grp">LEVEL 3 · THE DOSSIER</text>
+<rect x="1008" y="144" width="100" height="11" rx="3" fill="#2A3B52"/>
+<rect x="1150" y="142" width="74" height="26" rx="4" fill="#102A22" stroke="#1C7A5A"/>
+<text x="1160" y="159" fill="#25C58A" font-size="9.5" font-weight="600">CERTIFIED</text>
+<g fill="none" stroke="#304968">
+  <rect x="1008" y="176" width="50" height="22" rx="3"/><rect x="1064" y="176" width="50" height="22" rx="3"/>
+  <rect x="1120" y="176" width="50" height="22" rx="3"/><rect x="1176" y="176" width="48" height="22" rx="3"/>
+</g>
+<line x1="1008" y1="212" x2="1224" y2="212" stroke="#1D2B40"/>
+<rect x="1008" y="200" width="42" height="9" rx="2" fill="#2583F5" opacity=".6"/>
+<rect x="1058" y="200" width="42" height="9" rx="2" fill="#1D2B40"/>
+<rect x="1108" y="200" width="34" height="9" rx="2" fill="#1D2B40"/>
+<rect x="1150" y="200" width="42" height="9" rx="2" fill="#1D2B40"/>
+<rect x="1008" y="224" width="216" height="54" rx="4" fill="#0A1020" stroke="#1D2B40"/>
+<g fill="#1D2B40">
+  <rect x="1018" y="236" width="56" height="5" rx="2"/><rect x="1090" y="236" width="40" height="5" rx="2"/><rect x="1146" y="236" width="68" height="5" rx="2"/>
+  <rect x="1018" y="254" width="56" height="5" rx="2"/><rect x="1090" y="254" width="40" height="5" rx="2"/><rect x="1146" y="254" width="68" height="5" rx="2"/>
+</g>
+<text x="1008" y="291" class="sub">Certificate · Evidence · Files · History</text>
+
+<!-- ===================== ONBOARDING ===================== -->
+<text x="392" y="340" class="hd">First run — the only time the product explains itself</text>
+
+<rect x="392" y="356" width="212" height="112" rx="8" class="sec"/>
+<text x="408" y="378" class="grp">WELCOME MODAL</text>
+<text x="408" y="400" fill="#EDF3FC" font-size="12.5" font-weight="600">Welcome to InnoForge</text>
+<text x="408" y="418" class="sub">The six-step workflow, numbered,</text>
+<text x="408" y="432" class="sub">each with its real CLI command.</text>
+<rect x="408" y="440" width="86" height="18" rx="4" fill="none" stroke="#304968"/>
+<text x="416" y="453" fill="#8191A8" font-size="9.5">Skip</text>
+<rect x="500" y="440" width="92" height="18" rx="4" fill="#2583F5" opacity=".8"/>
+<text x="508" y="453" fill="#080D17" font-size="9.5" font-weight="600">Explore</text>
+
+<path d="M610 412 L648 412" class="arr" marker-end="url(#f)"/>
+
+<rect x="654" y="356" width="288" height="112" rx="8" class="sec"/>
+<text x="670" y="378" class="grp">INTERACTIVE TOUR — 8 STEPS</text>
+<text x="670" y="400" class="sub">Anchors a bubble to each rail item and dims</text>
+<text x="670" y="414" class="sub">the rest. Arrow keys, Escape, Previous/Next.</text>
+<g>
+  <circle cx="676" cy="432" r="4" fill="#2583F5"/><circle cx="690" cy="432" r="4" fill="#2583F5"/>
+  <circle cx="704" cy="432" r="4" fill="#52739E"/><circle cx="718" cy="432" r="4" fill="#1D2B40"/>
+  <circle cx="732" cy="432" r="4" fill="#1D2B40"/><circle cx="746" cy="432" r="4" fill="#1D2B40"/>
+  <circle cx="760" cy="432" r="4" fill="#1D2B40"/><circle cx="774" cy="432" r="4" fill="#1D2B40"/>
+</g>
+<text x="788" y="436" class="sub">Step 3 of 8</text>
+<text x="670" y="457" class="sub">On a phone it opens the nav drawer first, so no step points off screen.</text>
+
+<path d="M948 412 L986 412" class="arr" marker-end="url(#g)" stroke="#25C58A"/>
+
+<rect x="992" y="356" width="248" height="112" rx="8" class="sec"/>
+<text x="1008" y="378" class="grp">REMEMBERED</text>
+<text x="1008" y="400" class="sub">Both choices persist in localStorage.</text>
+<text x="1008" y="418" class="sub">Neither screen ever returns by itself.</text>
+<rect x="1008" y="430" width="216" height="26" rx="5" fill="#132B49" stroke="#2583F5"/>
+<text x="1020" y="447" fill="#45A5FF" font-size="10.5">Help in the top bar replays either one</text>
+
+<!-- ===================== THE LAW ===================== -->
+<rect x="40" y="636" width="1200" height="44" rx="8" fill="#101B2B" stroke="#1D2B40"/>
+<text x="60" y="664" fill="#A0AEC2" font-size="12.5">One rule across all eight sections: <tspan fill="#EDF3FC" font-weight="600">the summary is in the table, the detail is in a drawer, and your filters survive both.</tspan>  Nothing navigates away except a dossier you asked for.</text>
+
+<text x="392" y="500" class="hd">Why this shape</text>
+<text x="392" y="524" class="cap">A judge opens Pipeline, scans 19 candidates, clicks one, reads its gates, closes the drawer — and the table is exactly</text>
+<text x="392" y="543" class="cap">as they left it. Checking a second candidate costs one click, not a round trip through a detail page and the back button.</text>
+<text x="392" y="562" class="cap">That is the whole reason for the drawer: evidence is read by comparison, so comparison has to be cheap.</text>
+<text x="392" y="592" class="cap">The same pattern carries Repositories, Runs, Claims and Ledger — learn it once, and the product has no second idea in it.</text>
+</svg>

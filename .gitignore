@@ -1,0 +1,38 @@
+# ---- secrets: never ----
+.env
+.env.*
+
+# ---- virtualenvs and caches ----
+.venv/
+.venv-harbor/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+uv.lock
+*.coverage
+.coverage*
+build/
+*.egg-info/
+
+# ---- working trees, not source ----
+dryrun_repos/
+node_modules/
+
+# ---- generated deployment copies ----
+# deploy/ is produced from this tree by scripts/sync_frontend.py and
+# scripts/sync_backend.py, and is published as its own two repositories.
+# Keeping the copies here would duplicate the whole submission.
+deploy/
+
+# ---- run artifacts ----
+# runs/ holds the evidence this submission rests on, so most of it SHIPS.
+# Only the two directories that are machine state, not evidence, are excluded.
+runs/venvs/
+runs/intake/*/repo/
+runs/intake/*/.venv/
+
+# ---- not part of the submission ----
+# internal competitive-strategy planning doc, and the video render output
+INNODATA_TRACK1_CHAMPIONSHIP_DOSSIER.md
+brag-output-*/

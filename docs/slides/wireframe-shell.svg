@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" width="1280" height="700" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif">
+<defs>
+  <marker id="t" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+    <path d="M0 2 L6 4 L0 6 z" fill="#45A5FF"/>
+  </marker>
+  <style>
+    .w  { fill:none; stroke:#304968; stroke-width:1.2 }
+    .wf { fill:#101B2B; stroke:#304968; stroke-width:1.2 }
+    .wd { fill:none; stroke:#45A5FF; stroke-width:1.2; stroke-dasharray:5 4 }
+    .ph { fill:#1D2B40 }
+    .lb { fill:#8191A8; font-size:10.5px }
+    .lbs{ fill:#8191A8; font-size:9.5px }
+    .num{ fill:#45A5FF; font-size:10px; font-weight:600 }
+    .cap{ fill:#A0AEC2; font-size:11px }
+    .hd { fill:#EDF3FC; font-size:13px; font-weight:600 }
+  </style>
+</defs>
+<rect width="1280" height="700" fill="#0B1220"/>
+
+<text x="40" y="38" fill="#EDF3FC" font-size="21" font-weight="600">Wireframes — one application shell, three breakpoints</text>
+<text x="40" y="61" fill="#8191A8" font-size="13.5">Every page is the same skeleton. The shell owns navigation, the page header and the breadcrumb; a page only ever fills the content column.</text>
+
+<!-- ================= DESKTOP ================= -->
+<text x="40" y="96" class="hd">DESKTOP — 1280 px and above</text>
+<rect x="40" y="108" width="700" height="430" rx="6" class="wf"/>
+
+<!-- rail -->
+<rect x="40" y="108" width="126" height="430" class="w" fill="#0A1020"/>
+<rect x="52" y="120" width="14" height="14" rx="3" class="ph"/>
+<rect x="72" y="122" width="62" height="6" rx="2" class="ph"/>
+<rect x="72" y="132" width="48" height="4" rx="2" fill="#142238"/>
+<rect x="52" y="152" width="40" height="5" rx="2" fill="#142238"/>
+<rect x="52" y="164" width="102" height="16" rx="3" fill="#132B49" stroke="#2583F5" stroke-width="1"/>
+<rect x="52" y="192" width="46" height="5" rx="2" fill="#142238"/>
+<rect x="52" y="204" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="222" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="248" width="28" height="5" rx="2" fill="#142238"/>
+<rect x="52" y="260" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="278" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="296" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="322" width="40" height="5" rx="2" fill="#142238"/>
+<rect x="52" y="334" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="352" width="102" height="14" rx="3" class="ph"/>
+<rect x="52" y="510" width="70" height="6" rx="2" fill="#142238"/>
+
+<!-- topbar -->
+<line x1="166" y1="140" x2="740" y2="140" class="w"/>
+<rect x="180" y="118" width="54" height="7" rx="2" class="ph"/>
+<rect x="580" y="116" width="92" height="16" rx="4" class="ph"/>
+<rect x="682" y="116" width="20" height="16" rx="4" class="ph"/>
+<rect x="708" y="116" width="20" height="16" rx="4" class="ph"/>
+
+<!-- page head -->
+<rect x="182" y="158" width="120" height="13" rx="3" fill="#2A3B52"/>
+<rect x="182" y="178" width="250" height="7" rx="2" class="ph"/>
+
+<!-- metric row -->
+<rect x="182" y="200" width="130" height="48" rx="5" class="w"/>
+<rect x="320" y="200" width="130" height="48" rx="5" class="w"/>
+<rect x="458" y="200" width="130" height="48" rx="5" class="w"/>
+<rect x="596" y="200" width="130" height="48" rx="5" class="w"/>
+<rect x="194" y="214" width="34" height="13" rx="2" fill="#2A3B52"/>
+<rect x="194" y="233" width="58" height="5" rx="2" class="ph"/>
+<rect x="332" y="214" width="34" height="13" rx="2" fill="#2A3B52"/>
+<rect x="332" y="233" width="58" height="5" rx="2" class="ph"/>
+<rect x="470" y="214" width="34" height="13" rx="2" fill="#2A3B52"/>
+<rect x="470" y="233" width="58" height="5" rx="2" class="ph"/>
+<rect x="608" y="214" width="34" height="13" rx="2" fill="#2A3B52"/>
+<rect x="608" y="233" width="58" height="5" rx="2" class="ph"/>
+
+<!-- stage strip -->
+<rect x="182" y="262" width="126" height="42" rx="5" class="w"/>
+<rect x="316" y="262" width="126" height="42" rx="5" class="w"/>
+<rect x="450" y="262" width="126" height="42" rx="5" class="w"/>
+<rect x="584" y="262" width="142" height="42" rx="5" class="w"/>
+<text x="309" y="287" fill="#45A5FF" font-size="11">›</text>
+<text x="443" y="287" fill="#45A5FF" font-size="11">›</text>
+<text x="577" y="287" fill="#45A5FF" font-size="11">›</text>
+
+<!-- toolbar -->
+<rect x="182" y="318" width="210" height="18" rx="4" class="w"/>
+<rect x="400" y="318" width="96" height="18" rx="4" class="w"/>
+<rect x="504" y="318" width="96" height="18" rx="4" class="w"/>
+
+<!-- table -->
+<rect x="182" y="346" width="544" height="176" rx="5" class="w"/>
+<rect x="182" y="346" width="544" height="22" rx="5" fill="#0A1020"/>
+<line x1="182" y1="368" x2="726" y2="368" class="w"/>
+<rect x="194" y="354" width="48" height="6" rx="2" fill="#2A3B52"/>
+<rect x="300" y="354" width="48" height="6" rx="2" fill="#2A3B52"/>
+<rect x="420" y="354" width="48" height="6" rx="2" fill="#2A3B52"/>
+<rect x="560" y="354" width="48" height="6" rx="2" fill="#2A3B52"/>
+<rect x="650" y="354" width="48" height="6" rx="2" fill="#2A3B52"/>
+<g>
+  <rect x="183" y="369" width="542" height="26" fill="#132B49"/>
+  <rect x="183" y="369" width="2" height="26" fill="#2583F5"/>
+</g>
+<rect x="194" y="378" width="62" height="6" rx="2" fill="#45A5FF" opacity=".7"/>
+<rect x="300" y="378" width="40" height="6" rx="2" class="ph"/>
+<rect x="420" y="378" width="52" height="6" rx="2" class="ph"/>
+<rect x="560" y="378" width="34" height="6" rx="2" class="ph"/>
+<g fill="#1D2B40">
+  <rect x="194" y="404" width="62" height="6" rx="2"/><rect x="300" y="404" width="40" height="6" rx="2"/><rect x="420" y="404" width="52" height="6" rx="2"/><rect x="560" y="404" width="34" height="6" rx="2"/>
+  <rect x="194" y="430" width="62" height="6" rx="2"/><rect x="300" y="430" width="40" height="6" rx="2"/><rect x="420" y="430" width="52" height="6" rx="2"/><rect x="560" y="430" width="34" height="6" rx="2"/>
+  <rect x="194" y="456" width="62" height="6" rx="2"/><rect x="300" y="456" width="40" height="6" rx="2"/><rect x="420" y="456" width="52" height="6" rx="2"/><rect x="560" y="456" width="34" height="6" rx="2"/>
+  <rect x="194" y="482" width="62" height="6" rx="2"/><rect x="300" y="482" width="40" height="6" rx="2"/><rect x="420" y="482" width="52" height="6" rx="2"/><rect x="560" y="482" width="34" height="6" rx="2"/>
+</g>
+<line x1="182" y1="394" x2="726" y2="394" stroke="#172438"/>
+<line x1="182" y1="420" x2="726" y2="420" stroke="#172438"/>
+<line x1="182" y1="446" x2="726" y2="446" stroke="#172438"/>
+<line x1="182" y1="472" x2="726" y2="472" stroke="#172438"/>
+
+<!-- drawer overlay -->
+<rect x="470" y="108" width="270" height="430" rx="6" class="wd" fill="#0A1020" fill-opacity=".92"/>
+<rect x="486" y="124" width="74" height="9" rx="2" fill="#2A3B52"/>
+<rect x="486" y="140" width="130" height="12" rx="3" fill="#45A5FF" opacity=".55"/>
+<rect x="712" y="124" width="14" height="14" rx="3" class="ph"/>
+<g fill="#1D2B40">
+  <rect x="486" y="172" width="60" height="6" rx="2"/><rect x="600" y="172" width="100" height="6" rx="2"/>
+  <rect x="486" y="194" width="60" height="6" rx="2"/><rect x="600" y="194" width="80" height="6" rx="2"/>
+  <rect x="486" y="216" width="60" height="6" rx="2"/><rect x="600" y="216" width="90" height="6" rx="2"/>
+  <rect x="486" y="238" width="60" height="6" rx="2"/><rect x="600" y="238" width="70" height="6" rx="2"/>
+</g>
+<rect x="486" y="266" width="214" height="24" rx="4" class="w"/>
+<rect x="486" y="298" width="214" height="24" rx="4" class="w"/>
+<rect x="486" y="330" width="214" height="24" rx="4" class="w"/>
+<rect x="486" y="498" width="110" height="22" rx="4" fill="#2583F5" opacity=".8"/>
+<rect x="604" y="498" width="96" height="22" rx="4" class="w"/>
+
+<!-- callouts -->
+<g class="num">
+  <circle cx="54" cy="552" r="9" fill="none" stroke="#45A5FF"/><text x="51" y="556">1</text>
+  <circle cx="54" cy="578" r="9" fill="none" stroke="#45A5FF"/><text x="51" y="582">2</text>
+  <circle cx="54" cy="604" r="9" fill="none" stroke="#45A5FF"/><text x="51" y="608">3</text>
+  <circle cx="54" cy="630" r="9" fill="none" stroke="#45A5FF"/><text x="51" y="634">4</text>
+  <circle cx="424" cy="552" r="9" fill="none" stroke="#45A5FF"/><text x="421" y="556">5</text>
+  <circle cx="424" cy="578" r="9" fill="none" stroke="#45A5FF"/><text x="421" y="582">6</text>
+  <circle cx="424" cy="604" r="9" fill="none" stroke="#45A5FF"/><text x="421" y="608">7</text>
+  <circle cx="424" cy="630" r="9" fill="none" stroke="#45A5FF"/><text x="421" y="634">8</text>
+</g>
+<g class="cap">
+  <text x="72" y="556">Rail 230px — collapses to 60px, persisted</text>
+  <text x="72" y="582">Top bar 52px — breadcrumb, search, live runs</text>
+  <text x="72" y="608">Page header — owned by the shell, not the page</text>
+  <text x="72" y="634">Metric row — each KPI names its unit</text>
+  <text x="442" y="556">Stage strip — counts that reconcile</text>
+  <text x="442" y="582">Toolbar — search + filters + clear-all</text>
+  <text x="442" y="608">Table — sticky header, sortable, paginated</text>
+  <text x="442" y="634">Drawer 560px — detail, table context kept</text>
+</g>
+
+<!-- ================= TABLET ================= -->
+<text x="782" y="96" class="hd">TABLET — below 1024 px</text>
+<rect x="782" y="108" width="212" height="286" rx="6" class="wf"/>
+<line x1="782" y1="134" x2="994" y2="134" class="w"/>
+<rect x="792" y="116" width="13" height="11" rx="2" fill="#45A5FF" opacity=".75"/>
+<rect x="814" y="118" width="44" height="7" rx="2" class="ph"/>
+<rect x="940" y="116" width="18" height="13" rx="3" class="ph"/>
+<rect x="962" y="116" width="18" height="13" rx="3" class="ph"/>
+<rect x="794" y="148" width="92" height="11" rx="3" fill="#2A3B52"/>
+<rect x="794" y="166" width="150" height="6" rx="2" class="ph"/>
+<rect x="794" y="184" width="92" height="36" rx="4" class="w"/>
+<rect x="892" y="184" width="92" height="36" rx="4" class="w"/>
+<rect x="794" y="228" width="92" height="36" rx="4" class="w"/>
+<rect x="892" y="228" width="92" height="36" rx="4" class="w"/>
+<rect x="794" y="272" width="190" height="16" rx="4" class="w"/>
+<rect x="794" y="296" width="190" height="88" rx="4" class="w"/>
+<line x1="794" y1="314" x2="984" y2="314" class="w"/>
+<text x="782" y="416" class="cap">Rail becomes a slide-out drawer behind</text>
+<text x="782" y="434" class="cap">a menu button, with a scrim. Columns</text>
+<text x="782" y="452" class="cap">fall to one; the gutter narrows to 16px.</text>
+
+<!-- ================= MOBILE ================= -->
+<text x="1030" y="96" class="hd">MOBILE — 360–430 px</text>
+<rect x="1030" y="108" width="150" height="286" rx="10" class="wf"/>
+<line x1="1030" y1="132" x2="1180" y2="132" class="w"/>
+<rect x="1040" y="115" width="12" height="9" rx="2" fill="#45A5FF" opacity=".75"/>
+<rect x="1060" y="116" width="36" height="7" rx="2" class="ph"/>
+<rect x="1140" y="114" width="14" height="12" rx="3" class="ph"/>
+<rect x="1158" y="114" width="14" height="12" rx="3" class="ph"/>
+<rect x="1040" y="144" width="72" height="10" rx="3" fill="#2A3B52"/>
+<rect x="1040" y="160" width="120" height="5" rx="2" class="ph"/>
+<rect x="1040" y="176" width="66" height="32" rx="4" class="w"/>
+<rect x="1112" y="176" width="58" height="32" rx="4" class="w"/>
+<rect x="1040" y="214" width="66" height="32" rx="4" class="w"/>
+<rect x="1112" y="214" width="58" height="32" rx="4" class="w"/>
+<rect x="1040" y="254" width="130" height="14" rx="4" class="w"/>
+<rect x="1040" y="274" width="130" height="14" rx="4" class="w"/>
+<rect x="1040" y="296" width="130" height="56" rx="4" class="w"/>
+<rect x="1040" y="340" width="140" height="54" rx="8" class="wd" fill="#0A1020" fill-opacity=".95"/>
+<rect x="1086" y="346" width="38" height="3" rx="1.5" fill="#304968"/>
+<rect x="1050" y="356" width="60" height="8" rx="2" fill="#45A5FF" opacity=".5"/>
+<rect x="1050" y="372" width="110" height="5" rx="2" class="ph"/>
+<text x="1030" y="416" class="cap">Stage tiles become a 2×2 grid. The</text>
+<text x="1030" y="434" class="cap">detail drawer becomes a bottom sheet</text>
+<text x="1030" y="452" class="cap">at 92dvh. Tables scroll inside their own</text>
+<text x="1030" y="470" class="cap">box, so the page never scrolls sideways.</text>
+
+<!-- verified strip -->
+<rect x="782" y="496" width="398" height="168" rx="8" fill="#101B2B" stroke="#1D2B40"/>
+<text x="800" y="521" fill="#8191A8" font-size="11" letter-spacing="1.1">MEASURED, NOT ASSUMED</text>
+<text x="800" y="548" class="cap">11 routes × 6 widths — 1440 / 1280 / 1024 / 768 / 390 / 360</text>
+<text x="800" y="572" fill="#25C58A" font-size="12">Zero horizontal page overflow at every width</text>
+<text x="800" y="596" fill="#25C58A" font-size="12">Zero console errors on every route</text>
+<text x="800" y="620" class="cap">Touch targets meet 44px under pointer: coarse</text>
+<text x="800" y="644" class="cap">Drawers: Escape, focus trap, scrim, restored focus</text>
+</svg>
